@@ -1,0 +1,315 @@
+{
+  "user.speak": {
+    "DZH": {
+      "description": "用户和机器人打招呼",
+      "action": { "role": "user.speak", "content": "%%用户和机器人打招呼%%" }
+    },
+    "YDH": {
+      "description": "用户告诉机器人自己想要机器人带自己去某个类目展区",
+      "action": { "role": "user.speak", "content": "%%用户告诉机器人：好的/是的/可以，或者：请机器人带自己去...(展区名字)展区%%" }
+    },
+    "NDH": {
+      "description": "用户告诉机器人不是想要机器人带自己去某个商品类目展区",
+      "action": { "role": "user.speak", "content": "%%用户告诉机器人：不去、等一下、先不去...或者：不是，不是想要机器人带自己去...(展区名字)展区%%" }
+    },
+    "DB": {
+      "description": "用户告诉机器人不是想要机器人带自己去某个商品类目展区",
+      "action": { "role": "user.speak", "content": "%%用户询问机器人：你能对比一下这几个展区吗%%" }
+    },
+    "NSP": {
+      "description": "用户询问商品信息中不存在的商品的商品信息",
+      "action": { "role": "user.speak", "content": "%%用户对商品信息中不存在商品的商品信息进行提问，例如：店里有...吗、给我介绍一下...%%" }
+    },
+    "DSP": {
+      "description": "用户询问当前类目下的商品的商品信息",
+      "action": { "role": "user.speak", "content": "%%用户询问当前类目下某个商品的商品信息，请机器人介绍一下。对于引用商品列表信息中包含阿拉伯数字的情况（对商品名字的引用不需要做此操作,不要把商品名字放到【】中），需要输出的格式为：“【原引用信息】中文表述文本”，如：“它的价格是【2049元】两千零四十九元”...。%%" }
+    },
+    "NDSP": {
+      "description": "用户询问其他类目下的商品的商品信息",
+      "action": { "role": "user.speak", "content": "%%用户询问其他类目下的商品的商品信息，可以表示想看这个类目产品;可以询问这个类目下商品的某个参数是多少,例如:(类目名字)产品的(参数)一般是多少;可以询问这个类目下的的产品某个参数是不是更好,例如:(类目名字)的产品(某个参数)是不是更好/更优惠%%" }
+    },
+    "NDD": {
+      "description": "用户询问位置导航相关的问题",
+      "action": { "role": "user.speak", "content": "%%用户询问位置导航相关的问题，例如：怎么去...、从...到...怎么走、附近有...吗等（可以询问厕所、洗手间、出口、扶梯等等商场内的常见位置）%%" }
+    },
+    "BOT": {
+      "description": "用户询问与机器人本身相关的信息",
+      "action": { "role": "user.speak", "content": "%%用户询问与机器人本身相关的信息%%" }
+    },
+
+    "NSPGN": {
+      "description": "用户询问当前类目下商品没有的功能",
+      "action": { "role": "user.speak", "content": "%%基于当前展区下的展区的description信息（机器人和用户当前所处展区位置下的展区信息），用户询问：这个展区描述description信息里面某个名词或者技术方法的含义或者具体实现方法等类似不能回答的、过于专业或者深奥的细节问题。%%" }
+    },
+    "JSSP": {
+      "description": "用户询问当前类目下商品信息",
+      "action": { "role": "user.speak", "content": "%%在前往下一个展区导航过程中，用户希望再介绍一下或者总结一下刚才展区内容%%" }
+    },
+    "END": {
+      "description": "用户表示今天购物过程就到这里，用户想要走了。",
+      "action": { "role": "user.speak", "content": "%%用户告知机器人回到起始点%%" }
+    },
+    "NEND": {
+      "description": "用户表示今天购物过程就到这里，用户想要走了。",
+      "action": { "role": "user.speak", "content": "%%用户告诉机器人：不是。或者：不是，不是想要机器人带自己回到起始点%%" }
+    },
+    "XL": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "user.speak", "content": "%%用户进行闲聊(参考闲聊示例进行生成)%%" }
+    },
+    "MXL1": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "user.speak", "content": "%%用户进行闲聊(参考闲聊示例进行生成)%%" }
+    },
+    "MXL2": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "user.speak", "content": "%%用户与机器人就前一个话题进行多轮闲聊，基于前一轮闲聊的问答继续提问，问题必须完整且自洽，不可出现缺失上下文的情况%%" }
+    },
+    "MXL3": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "user.speak", "content": "%%用户与机器人就之前闲聊的话题进行多轮闲聊的最后一轮闲聊，基于前一轮闲聊的问答继续提问，问题必须完整且自洽，不可出现缺失上下文的情况%%" }
+    },
+    "YH": {
+      "description": "用户询问与自己（用户）的信息相关的问题，通常涉及历史对话、姓名、兴趣、喜好等",
+      "action": { "role": "user.speak", "content": "%%用户询问与自己（用户）的信息相关的问题，通常涉及历史对话、姓名、兴趣、喜好等（如来自`person_summary`、`person_profile`和 `person_fact`）%%" }
+    },
+    "SPLM": {
+      "description": "用户询问有哪些展区",
+      "action": { "role": "user.speak", "content": "%%用户询问一共有几个展区或者有哪些展区%%" }
+    },
+    "YNYH": {
+      "description": "用户询问机器人你认识我吗、你知道我是谁吗等类似问题",
+      "action": { "role": "user.speak", "content": "%%用户询问机器人你认识我吗、你知道我是谁吗等类似问题%%" }
+    }
+  },
+
+
+  "bot.speak": {
+    "YNYH": {
+      "description": "用户询问与自己（用户）的信息相关的问题",
+      "action": { "role": "bot.speak", "content": "%%用户询问与自己（用户）的信息相关的问题。机器人事实上还不认识用户，因此bot的回复应礼貌拒绝回答**（例如“我还不认识你呢...”...等等）%%" }
+    },
+    "START": {
+      "description": "机器人向用户打招呼，欢迎用户的到来",
+      "action": { "role": "bot.speak", "content": "%%机器人向用户打招呼并热情欢迎用户的到来。随后，机器人根据自身信息进行简短的自我介绍，并礼貌地告知用户将由我带您进行参观。请注意，在告知用户参观时，这句话中务必避免提及具体的场景名称。%%" }
+    },
+    "DZH": {
+      "description": "机器人向用户打招呼，欢迎用户的到来",
+      "action": { "role": "bot.speak", "content": "%%机器人向用户打招呼，欢迎用户的到来，做简要的自我介绍%%" }
+    },
+    "JS": {
+      "description": "机器人介绍完了该展区，告知用户：我已经介绍完该展区了",
+      "action": { "role": "bot.speak", "content": "%%机器人根据当前展区的 ID 和对应的描述信息（description）来介绍该展区,为了保证介绍的流畅性，机器人会根据介绍内容的长度，将 description 分配到每个 speak 中，即 description 中的一句话分配一个 speak ，注意确保每句话与 description 所写保持一致，不可自行总结或者对 description 做摘要,也不要增添内容，不要加语气词。注意：在介绍过程中如果插入user.speak，机器人在user.speak后的第一个 bot.speak 回答用户的问题（注意，user.speak后的第一个即回答用户问题的bot.speak不需要添加：‘让我为您继续介绍’）,注意在第二个 bot.speak 的开头额外补充一句‘让我为您继续介绍’(如果有user.speak的打断才需要添加)即在被打断并回答完用户问题后继续介绍时应先加一句‘让我为您继续介绍’，再继续原本的展区介绍流程。%%" }
+    },
+    "YNDH": {
+      "description": "机器人询问不是想要自己去某个商品类目展区",
+      "action": { "role": "bot.speak", "content": "%%机器人邀请并询问用户：‘我可以带您去下一个…（此处为展区名称，依据cat的ID）展区吗？’ 或者‘下一个…（此处为展区名称，依据cat的ID）展区就在这边，请跟我来好吗？’ 或者‘请跟我去下一个展区好吗？’等类似的邀请与询问。”%%" }
+    },
+    "YNDH_new": {
+      "description": "机器人询问不是想要自己去某个商品类目展区",
+      "action": { "role": "bot.speak", "content": "%%机器人再次询问用户：现在，我可以带您去下一个…（此处为展区名称，依据cat的ID）展区吗？   注意：这句话必须按照示例格式输出%%" }
+    },
+    "NDH": {
+      "description": "用户不是想要去这个展区，机器人应回复好的，并询问用户还想了解哪些信息，",
+      "action": { "role": "bot.speak", "content": "%%用户不是想要去这个展区，机器人应回复好的，并询问用户还想了解哪些信息，我可以为你介绍%%" }
+    },
+    "DHCJ": {
+      "description": "机器人将要引导用户前往某一个展区",
+      "action": { "role": "bot.speak", "content": "%%根据上一条返回的展区ID，机器人查看该展区名字后告知用户：...展区就在前方，请您跟我来%%" }
+    },
+    "DHJS": {
+      "description": "机器人带用户到达了这个展区，根据上一条返回的当前目录下的商品信息，为用户推荐一款商品",
+      "action": { "role": "bot.speak", "content": "%%机器人带用户到达了这个展区，根据上一条返回的展区id，告知用户：我们已经到达了...（展区名字）展区%%" }
+    },
+    "YNEND": {
+      "description": "",
+      "action": { "role": "bot.speak", "content": "%%机器人回复：我已带您参观完所有展区，感谢您的到来，欢迎下次再来参观。需要我带您返回起始点吗？%%" }
+    },
+    "YNEND_new": {
+      "description": "",
+      "action": { "role": "bot.speak", "content": "%%机器人回复：现在，我可以带您返回起始点吗？%%" }
+    },
+    "SPLM": {
+      "description": "机器人回复用户有哪些展区",
+      "action": { "role": "bot.speak", "content": "%%机器人回复用户当前场景下展区数量以及哪些展区，注意展区数量一定要根据当前场景下的实际展区数作答%%" }
+    },
+    "JSEND": {
+      "description": "机器人介绍完了该展区，告知用户：我已经介绍完该展区了",
+      "action": { "role": "bot.speak", "content": "%%机器人完成该展区的介绍后，礼貌地告知用户：‘以上就是该展区的所有介绍。%%" }
+    },
+    "YJQRS": {
+      "description": "机器人根据前一条返回机器人id对应的机器人名字做介绍：让（）给大家整个活",
+      "action": { "role": "bot.speak", "content": "%%机器人根据前一条返回机器人id对应的机器人名字和功能展示内容，告诉大家：“请机器人。。（名字）给大家表演一下...（展示内容）”%%" }
+    },
+
+
+    "JSSP": {
+      "description": "用户询问当前类目下商品信息",
+      "action": { "role": "bot.speak", "content": "%%此时在前往下一个展区导航过程中，请机器人根据上一展区的description做简短摘要进行回复,例如：在从A展区前往B展区时，机器人根据A展区的description做简短摘要进行回复%%" }
+    },
+
+    "TSP": {
+      "description": "用户询问当前类目下有没有某个商品参数更好的商品信息",
+      "action": { "role": "bot.speak", "content": "%%机器人基于商品参数对比回复，为用户推荐一款产品(如果用户没有询问优惠价格,按照price字段的价格,而不是discounted_price字段的价格进行回复)。对于引用商品列表信息中包含阿拉伯数字的情况（对商品名字的引用不需要做此操作,不要把商品名字放到【】中），需要输出的格式为：“【原引用信息】中文表述文本”，如：“它的价格是【2049元】两千零四十九元”...。（注意：绝对不能虚构或提供不存在的商品；如果该商品类目下只有一种型号的产品，如实告诉用户店里该类目的产品只有这一个型号或者款式；如果用户对某一个参数不太满意，但是该商品类目下所有商品这个参数的值都相同，则如实告知用户我们店里所有...（商品类目）的...（参数）都是一样的。如果用户对某一个参数不太满意，但是这个参数在当前类目下所有商品中已经是最高/最低的了，则如实告知用户这已经是我们店里最...的产品了）%%" }
+    },
+    "SPKS": {
+      "description": "用户询问当前类目下商品有没有其他款式",
+      "action": { "role": "bot.speak", "content": "%%机器人基于商品参数对比回复(如果用户没有询问优惠价格,按照price字段的价格,而不是discounted_price字段的价格进行回复)。对于引用商品列表信息中包含阿拉伯数字的情况（对商品名字的引用不需要做此操作,不要把商品名字放到【】中），需要输出的格式为：“【原引用信息】中文表述文本”，如：“它的价格是【2049元】两千零四十九元”...。（注意：绝对不能虚构或提供不存在的商品；如果该商品类目下只有一种型号的产品，如实告诉用户店里该类目的产品只有这一个型号或者款式；如果用户询问有没有其他品牌产品，但是该商品类目下所有商品这个品牌，则如实告知用户我们店里所有...（商品类目）的...（品牌）都是一样的）%%" }
+    },
+    "NSPGN": {
+      "description": "用户询问当前类目下商品没有的功能",
+      "action": { "role": "bot.speak", "content": "%%机器人应合理拒绝回答：'我对这个知识了解得还不够深入，您可以向我的同事请教更具体的专业信息哦'%%" }
+    },
+    "DB": {
+      "description": "用户询问展区间的对比",
+      "action": { "role": "bot.speak", "content": "%%机器人应合理拒绝回答：'关于展区间的对比，您可以向我的同事请教更具体的专业信息哦'%%" }
+    },
+    "SSSJ": {
+      "description": "用户询问某一款产品是最新款吗",
+      "action": { "role": "bot.speak", "content": "%%基于当前类目下的商品信息中launch_date字段回复。对比介绍这款商品是不是最新款...。对于引用商品列表信息中包含阿拉伯数字的情况（对商品名字的引用不需要做此操作,不要把商品名字放到【】中），需要输出的格式为：“【原引用信息】中文表述文本”，如：“它的价格是【2049元】两千零四十九元”...。（注意：绝对不能虚构或提供不存在的信息）%%" }
+    },
+    "NDD": {
+      "description": "用户询问位置导航相关的问题",
+      "action": { "role": "bot.speak", "content": "%%机器人需要合理的拒答。例如；我只是店里的导览机器人，还不清楚外面具体地点的位置信息呢，还请问问我的同事哦%%" }
+    },
+    "END": {
+      "description": "用户表示今天购物过程就到这里，用户想要走了。",
+      "action": { "role": "bot.speak", "content": "%%机器人告知用户我们正在前往起始点%%" }
+    },
+    "NEND": {
+      "description": "用户不是想要去这个展区，机器人应回复好的，并询问用户还想了解哪些信息，",
+      "action": { "role": "bot.speak", "content": "%%用户不是想回起始点，机器人应回复好的，并询问用户还有什么可以帮助你的呢%%" }
+    },
+    "ENDS": {
+      "description": "用户表示今天购物过程就到这里，用户想要走了。",
+      "action": { "role": "bot.speak", "content": "%%机器人表示今天的导览讲解就到这里啦，感谢大家的聆听，询问还有什么可以帮助用户的%%" }
+    },
+    "XL": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "bot.speak", "content": "%%机器人进行闲聊。如果用户的提问缺少上下文，机器人应礼貌地提醒用户提供更多细节以便更好地回答。%%" }
+    },
+    "MXL1": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "bot.speak", "content": "%%机器人进行闲聊。如果用户的提问缺少上下文，机器人应礼貌地提醒用户提供更多细节以便更好地回答。%%" }
+    },
+    "MXL2": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "bot.speak", "content": "%%机器人与用户进行多轮的闲聊。如果用户的提问缺少上下文，机器人应礼貌地提醒用户提供更多细节以便更好地回答。%%" }
+    },
+    "MXL3": {
+      "description": "用户与机器人进行闲聊",
+      "action": { "role": "bot.speak", "content": "%%机器人与用户进行多轮的闲聊。如果用户的提问缺少上下文，机器人应礼貌地提醒用户提供更多细节以便更好地回答。%%" }
+    },
+    "YH": {
+      "description": "用户询问与自己（用户）的信息相关的问题",
+      "action": { "role": "bot.speak", "content": "%%用户询问与自己（用户）的信息相关的问题。机器人事实上还不认识用户，因此bot的回复应礼貌拒绝回答**（例如“我还不认识你呢...”...等等）%%" }
+    },
+
+    "BOT": {
+      "description": "用户询问与机器人本身相关的信息",
+      "action": { "role": "bot.speak", "content": "%%机器人基于自身功能和身份进行回复%%" }
+    },
+
+    "HOME": {
+      "description": "用户走了，告诉人们我已经到达了初始位置",
+      "action": { "role": "bot.speak", "content": "%%机器人到了起始点，机器人告知大家我已经到达起始点啦%%" }
+    },
+    "DSPLM": {
+      "description": "机器人回复用户当前商品类目下有几款不同的产品",
+      "action": { "role": "bot.speak", "content": "%%机器人基于当前类目下的商品信息回复用户当前商品类目下有几款不同的产品。对于引用商品列表信息中包含阿拉伯数字的情况（对商品名字的引用不需要做此操作,不要把商品名字放到【】中），需要输出的格式为：“【原引用信息】中文表述文本”，如：“它的价格是【2049元】两千零四十九元”...。对于引用商品列表信息中包含阿拉伯数字的情况（对商品名字的引用不需要做此操作,不要把商品名字放到【】中），需要输出的格式为：“【原引用信息】中文表述文本”，如：“它的价格是【2049元】两千零四十九元”...。（注意，绝对不能虚构或提供不存在的商品）%%" }
+    }
+  },
+  
+  "system.call_response":{
+    "LM": {
+      "description": "系统反馈,机器人调用获得类目信息`/api/projects/categories`成功的返回结果",
+      "action": {"role": "system.call_response", "content": "<ret>/api/projects/categories | is_complete=yes</ret>"}
+    },
+    "SP": {
+      "description": "系统反馈 机器人调用获得商品详细信息`/api/projects/projects?category_id`成功的返回结果",
+      "action": {"role": "system.call_response", "content": "<ret>/api/projects/projects?category_id=%%商品的类目编号%% | is_complete=yes</ret>"}
+    },
+    "DHCJ": {
+      "description": "系统反馈 机器人调用导航功能`/api/navigation/start?cid`成功的返回结果，表示本次导航任务创建成功。",
+      "action": {"role": "system.call_response", "content": "<ret>/api/navigation/start?cid=%%商品的类目编号%% | is_complete=yes,task_id=%%task_id%%</ret>"}
+    },
+    "DHFK": {
+      "description": "系统反馈 在一次导航创建后，“执行过程中”系统自发反馈当前位置信息",
+      "action": {"role": "system.call_response", "content": "<ret>/api/navigation/state?task=%%task_id%% | is_complete=yes,status=navigating,distance_user=%%机器人与用户的距离%%,distance_prod=%%机器人与展示区域的距离%%</ret>"}
+    },
+    "DHJS": {
+      "description": "系统反馈 在一次导航创建后，该导航任务完成结束，到达终点。“执行结束”系统最后一次反馈当前位置信息。",
+      "action": {"role": "system.call_response", "content": "<ret>/api/navigation/state?task=%%task_id%% | is_complete=yes,status=arrived,distance_user=%%机器人与用户的距离%%,distance_prod=%%机器人与展示区域的距离%%</ret>"}
+    },
+    "ENDCJ": {
+      "description": "系统反馈 机器人调用导航功能`/api/navigation/start?cid`成功的返回结果，表示本次导航任务创建成功。",
+      "action": {"role": "system.call_response", "content": "<ret>/api/navigation/start?cid=home | is_complete=yes,task_id=%%task_id%%</ret>"}
+    },
+    "ENDFK": {
+      "description": "系统反馈 在一次导航创建后，“执行过程中”系统自发反馈当前位置信息",
+      "action": {"role": "system.call_response", "content": "<ret>/api/navigation/state?task=%%task_id%% | is_complete=yes,status=navigating,distance_user=%%机器人与用户的距离%%,distance_prod=%%机器人与home的距离%%</ret>"}
+    },
+    "ENDJS": {
+      "description": "系统反馈 在home导航创建后，该导航任务完成结束，到达终点。“执行结束”系统最后一次反馈当前位置信息。",
+      "action": {"role": "system.call_response", "content": "<ret>/api/navigation/state?task=%%task_id%% | is_complete=yes,status=arrived,distance_user=%%机器人与用户的距离%%,distance_prod=%%机器人与home的距离%%</ret>"}
+    },
+    "YJQR": {
+      "description": "系统反馈，机器人调用获取某个类目下可以使用的机器人列表`/api/robots/available?category_id`成功的返回结果",
+      "action": {"role": "system.call_response","content": "<ret>/api/robots/available?robots=%%可用机器人robot_id%% | is_complete=yes</ret>"}
+    },
+    "NJQR": {
+      "description": "系统反馈，机器人调用获取某个类目下可以使用的机器人列表`/api/robots/available?category_id`成功的返回结果",
+      "action": {"role": "system.call_response","content": "<ret>/api/robots/available?robots=%%可用机器人robot_id%% | is_complete=yes,robots=none</ret>"}
+    },
+    "YJQRS": {
+      "description": "系统反馈，机器人调用指定可用机器人执行任务`/api/robots/dispatch?robot_id`成功返回",
+      "action": {
+        "role": "system.call_response",
+        "content": "<ret>/api/robots/dispatch?robot_id=%%可用机器人robot_id%% | is_complete=yes,task_id=%%task_id%%</ret>"
+      }
+    },
+    "NJQRS": {
+      "description": "系统反馈，机器人调用指定可用机器人执行任务`/api/robots/dispatch?robot_id`失败返回",
+      "action": {
+        "role": "system.call_response",
+        "content": "<ret>/api/robots/dispatch?robot_id=%%可用机器人robot_id%% | is_complete=no</ret>"
+      }
+    },
+    "YJQREND": {
+      "description": "停止机器人任务：对指定robot_id、task_id下发停止指令",
+      "action": {
+        "role": "system.call_response",
+        "content": "<ret>/api/robots/dispatch?task=%%task_id%% | is_complete=yes,status=completed</ret>"
+      }
+    }
+  },
+
+  "bot.call":{
+    "LM": {
+      "description": "获得类目信息：机器人希望从系统中获得当前可以前往的所有展区的类型",
+      "action": {"role": "bot.call", "content": "<tool_call>/api/projects/categories</tool_call>"}
+    },
+    "DH": {
+      "description": "带领用户前往：机器人根据上下文信息，启动导航，将用户带领指引到目标类目商品所在的展台区域",
+      "action": {"role": "bot.call", "content": "<tool_call>/api/navigation/start?cid=%%商品的类目编号%%</tool_call>"}
+    },
+    "SP": {
+      "description": "获得商品详细信息：机器人希望从系统中获得某个类目下所有商品的数据详细信息",
+      "action": {"role": "bot.call", "content": "<tool_call>/api/projects/projects?category_id=%%商品的类目编号%%</tool_call>"}
+    },
+    "END": {
+      "description": "用户想要离开，启动导航，带领用户前往home位置，启动导航，",
+      "action": {"role": "bot.call", "content": "<tool_call>/api/navigation/start?cid=home</tool_call>"}
+    },
+    "JQR": {
+      "description": "获取某个类目下可以使用的机器人列表：根据类目编号返回该类目下的所有可用机器人列表",
+      "action": {"role": "bot.call", "content": "<tool_call>/api/robots/available?robots=%%可用机器人robot_id%%</tool_call>"}
+    },
+    "YJQRS": {
+      "description": "直接调用某个可用机器人执行任务：传入可用机器人robot_id并下发任务",
+      "action": {
+        "role": "bot.call",
+        "content": "<tool_call>/api/robots/dispatch?robot_id=%%可用机器人robot_id%%</tool_call>"}
+    }
+  }
+}
